@@ -35,7 +35,7 @@ def cut_mp3(source_dir):
 
             cut = audio[start:end]
 
-            cut_path = os.path.join(OUTPUT_DIR, f"task_sherlock_{chapter}-run{i:02}.wav")
+            cut_path = os.path.join(OUTPUT_DIR, f"task-sherlock_{chapter}_run{1+i:02}.wav")
             cut.export(cut_path, format="wav")
 
 
